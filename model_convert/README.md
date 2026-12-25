@@ -69,7 +69,7 @@ bash model_convert/00_prepare_golden.sh
 bash model_convert/01_convert_gguf.sh
 ```
 
-调用 `src/llama.cpp/tools/axera/convert_fun_asr_nano_to_gguf.py` 生成：
+调用 `src/llama.cpp/tools/axera/fun_asr_nano_gguf.py` 生成：
 - `artifacts/fun-asr-nano-2512-bf16.gguf`（Qwen3-0.6B BF16，清理 `<think>` 模板，保留 tied embeddings）
 - `artifacts/mmproj-fun-asr-nano-2512-bf16.gguf`（70L SAN-M + 2L Adaptor BF16，FSMN 权重转为 tap-major `[11, 512]` F32）
 - `artifacts/mmproj-fun-asr-nano-2512-q8_0.gguf`（可选 Q8_0 音频编码器/适配器，冷启动更快）
