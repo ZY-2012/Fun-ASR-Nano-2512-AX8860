@@ -1,0 +1,28 @@
+# Workspaces & build outputs
+original-model/
+src/
+third_party/
+build/
+artifacts/
+package/
+tmp/
+logs/
+model_convert/env.local.sh
+
+# Python / OS / Editor
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.swp
+*.log
+
+# Large binary artifacts
+*.gguf
+*.axmodel
+*.layout
+*.pt
+*.safetensors
+*.tar.xz
+*.tar.gz
+*.zip
